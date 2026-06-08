@@ -1,0 +1,6 @@
+{
+  "name": "Bone Fracture AutoML Lab",
+  "description": "An interactive, easy-to-learn playground and tutor for bone fracture 10-class deep learning AutoML, featuring training simulators, Test-Time Augmentation (TTA) previews, and visual code explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
